@@ -1,5 +1,4 @@
-##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Contracts\Smarty\Extension\SmartyCompilerInterface
+##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!# Imponeer\Contracts\Smarty\Extension\SmartyCompilerInterface
 
 Interface that lets to define smarty compiler extension (that is not internal function based)
 
